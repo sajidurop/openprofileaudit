@@ -1,0 +1,18 @@
+{
+  "name": "openprofileaudit",
+  "version": "1.0.0",
+  "description": "OpenProfileAudit: Audit your Instagram profile and get a 0-100 score with fixes. In simple words: it checks your profile photo, bio, username and highlights and tells you what to fix so visitors follow you. Free, open-source, self-hosted Instagram growth audit + the 30-day growth plan ebook at growinsta.alltoolfree.site",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT",
+  "author": "Sajidur",
+  "homepage": "https://growinsta.alltoolfree.site",
+  "keywords": [
+    "instagram profile audit",
+    "profile checker",
+    "instagram audit tool",
+    "grow instagram"
+  ]
+}
